@@ -1,0 +1,6 @@
+# Example .gitignore for a C++/Love2D project
+build/
+*.o
+*.obj
+*.exe
+.DS_Store
